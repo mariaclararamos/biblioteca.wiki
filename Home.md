@@ -1,0 +1,9 @@
+Em uma biblioteca de São Paulo estava ocorrendo um número muito grande de atraso de devoluções, ausências delas e até mesmo dificuldade dos alunos encontrarem os livros que precisavam pela falta da organização e informações.
+1-O grande problema por ela enfrentada é a falta de um sistema para ajudar na busca de livros e contabilizar os números de livros emprestados, devolvidos e atrasados.
+2-A principal razão por essa demanda é o tamanho da biblioteca e seus livros, onde fica inviável a contabilização das atividades em um caderno ou em algo sem atividade tecnológica. O esquecimento dos alunos das datas de devolução e a falta da presença de um calendário para as bibliotecárias conseguirem cobrar os alunos, são os grandes desafios.
+3- Nosso software terá uma interface autoexplicativa para contribuir para a democratização de seu uso, o sistema da biblioteca primeiramente terá um banco de dados com todos os livros ali presentes e onde estão localizados, após o público achar seu livro escolhido é necessário realizar um cadastro em nosso sistema com seus principais dados, email, telefone e a data em que ocorreu o empréstimo.
+Logo após ele poderá utilizar o livro até a sua data limite, mas quando se aproximar a data de devolução irá receber SMS e e-mails sinalizando que a data de entrega se aproxima e que se não devolver sua conta será bloqueada e não poderá mais pegar livros emprestados, além disso aparecerá para os trabalhadores da biblioteca seu nome e telefone para contribuir para a cobrança.
+4- Serão todos aqueles que fazem uso da biblioteca e daqueles que trabalhão lá.
+5- A localização exata do livro procurado, o alarme no dia certo para a devolução, o cadastro feito pelo aluno com os seus dados.
+6- Demora na entrega do software, erros no cadastro e localização de livros.
+
