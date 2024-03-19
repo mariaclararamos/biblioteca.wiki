@@ -34,3 +34,5 @@ Fluxo de Exceção:
 empréstimo do livro em um registro físico.
 2. O bibliotecário informa ao usuário sobre a situação e orienta sobre o processo 
 de devolução
+
+Link diagrama: https://drive.google.com/file/d/1Uh1Ay4C87LEV0Tv9G4wcOhjH92kS8-yZ/view?usp=drivesdk
