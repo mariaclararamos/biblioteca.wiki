@@ -16,9 +16,6 @@ Fluxo Básico:
 1. O bibliotecário registra o empréstimo do livro no sistema, associando-o ao 
 usuário.
 2. O bibliotecário empresta o livro ao usuário.
-![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/56e3338c-79a1-433f-85e0-1a3b1e241188)
-
-
 3. O bibliotecário registra a data de devolução do livro.
 7. O bibliotecário confirma o empréstimo ao usuário e fornece quaisquer instruções 
 relevantes.
@@ -41,3 +38,7 @@ de devolução
 Link diagrama: https://drive.google.com/file/d/1Uh1Ay4C87LEV0Tv9G4wcOhjH92kS8-yZ/view?usp=drivesdk
 
 ![image](https://github.com/mariaclararamos/biblioteca/assets/129768937/6cdbf0b4-97e7-442b-aed2-2751b553c5a3)
+
+Especificação de caso de Uso
+![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/56e3338c-79a1-433f-85e0-1a3b1e241188)
+
