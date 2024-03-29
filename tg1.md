@@ -36,3 +36,5 @@ empréstimo do livro em um registro físico.
 de devolução
 
 Link diagrama: https://drive.google.com/file/d/1Uh1Ay4C87LEV0Tv9G4wcOhjH92kS8-yZ/view?usp=drivesdk
+
+![image](https://github.com/mariaclararamos/biblioteca/assets/129768937/6cdbf0b4-97e7-442b-aed2-2751b553c5a3)
