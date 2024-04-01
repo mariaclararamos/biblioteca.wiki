@@ -1,7 +1,9 @@
-TG1) CONTEXTO::
+TG1) CONTEXTO:
+
 Uma pequena biblioteca na cidade de Higienópolis tem enfrentado dificuldades no atendimento aos seus clientes, visto que todo o cadastro é feito de forma manual pelo bibliotecário local. Diante desses impasses, o proprietário do estabelecimento decidiu aprimorar o sistema de atendimento com a implementação de um software para auxiliar no atendimento ao cliente, visando mitigar possíveis atrasos e transtornos na entrega dos livros.
 
 TG1.2) DIAGRAMA DE CASO DE USO:
+
 Link diagrama: https://drive.google.com/file/d/1Uh1Ay4C87LEV0Tv9G4wcOhjH92kS8-yZ/view?usp=drivesdk
 
 ![image](https://github.com/mariaclararamos/biblioteca/assets/129768937/6cdbf0b4-97e7-442b-aed2-2751b553c5a3)
@@ -43,5 +45,6 @@ empréstimo do livro em um registro físico.
 de devolução
 
 TG2)ESPECIFICAÇÃO DO CASO DE USO:
+Sistema bibliotecário;
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/56e3338c-79a1-433f-85e0-1a3b1e241188)
 
