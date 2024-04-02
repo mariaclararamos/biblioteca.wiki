@@ -1,6 +1,12 @@
 TG1) CONTEXTO:
 
-Uma pequena biblioteca na cidade de Higienópolis tem enfrentado dificuldades no atendimento aos seus clientes, visto que todo o cadastro é feito de forma manual pelo bibliotecário local. Diante desses impasses, o proprietário do estabelecimento decidiu aprimorar o sistema de atendimento com a implementação de um software para auxiliar no atendimento ao cliente, visando mitigar possíveis atrasos e transtornos na entrega dos livros.
+Em uma biblioteca de São Paulo ocorreu um número muito grande de atrasos de devoluções, ausências delas e até a mesma dificuldade dos alunos em encontrar os livros que precisavam pela falta de organização e informações. 
+1-O grande problema por ela enfrentada é a falta de um sistema para ajudar na busca de livros e contabilizar os números de livros emprestados, reembolsos e atrasos. 
+2-A principal razão dessa demanda é o tamanho da biblioteca e de seus livros, onde fica inviável a contabilização das atividades em um caderno ou em algo sem atividade tecnológica. O esquecimento dos alunos das datas de devolução e a falta da presença de um calendário para as bibliotecárias conseguirem cobrar os alunos são os grandes desafios. 
+3- O sistema da biblioteca primeiramente terá um banco de dados com todos os livros ali presentes e onde estão localizados, após o público achar seu livro escolhido é necessário realizar um cadastro em nosso sistema com seus principais dados, email, telefone e dados em que ocorreu o empréstimo. Logo após ele poderá utilizar o livro até seu data limite, mas quando se aproximar da data de devolução receberá SMS e e-mails sinalizando que a data de entrega se aproxima e que se não devolver sua conta ficará bloqueada e não poderá mais recuperar livros emprestados, além disso aparecerá para os trabalhadores da biblioteca seu nome e telefone para contribuir para a cobrança. 
+4- Serão todos aqueles que fazem uso da biblioteca e aqueles que trabalham lá.
+5- A localização exata do livro procurado, o alarme no dia certo para a devolução, o cadastro feito pelo aluno com os seus dados. 
+6- Demora na entrega do software, erros no cadastro e localização de livros.
 
 TG1.2) DIAGRAMA DE CASO DE USO:
 
@@ -47,4 +53,9 @@ de devolução
 TG2)ESPECIFICAÇÃO DO CASO DE USO:
 Sistema bibliotecário;
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/56e3338c-79a1-433f-85e0-1a3b1e241188)
+
+TG3) DIAGRAMA DE CLASSES:
+
+![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/b6eb0718-c43a-4095-b11b-b07e6a0298c5)
+
 
