@@ -56,6 +56,7 @@ Sistema bibliotecário;
 
 TG3) DIAGRAMA DE CLASSES:
 
-![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/b6eb0718-c43a-4095-b11b-b07e6a0298c5)
+https://drive.google.com/file/d/1Fr2ZOZGDo1cAbBs2moEJ72Ahau0drxc7/view?usp=sharing
+![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/9a6967f3-9e46-4079-af47-4cc255011ebd)
 
 
