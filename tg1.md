@@ -59,4 +59,8 @@ TG3) DIAGRAMA DE CLASSES:
 https://drive.google.com/file/d/1Fr2ZOZGDo1cAbBs2moEJ72Ahau0drxc7/view?usp=sharing
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/9a6967f3-9e46-4079-af47-4cc255011ebd)
 
+TG4) DIAGRAMA DE SEQUENCIA:
+![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/d4e1049d-d83c-4a88-9e27-26f565b9b76a)
+
+
 
