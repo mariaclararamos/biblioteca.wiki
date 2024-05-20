@@ -63,5 +63,7 @@ https://drive.google.com/file/d/1Fr2ZOZGDo1cAbBs2moEJ72Ahau0drxc7/view?usp=shari
 TG4) DIAGRAMA DE SEQUENCIA:
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/d4e1049d-d83c-4a88-9e27-26f565b9b76a)
 
+TG5 - Diagrama de Sequência Detalhado (Projeto) - CADASTRO.
+![Captura de tela_20-5-2024_102839_](https://github.com/mariaclararamos/biblioteca/assets/162518972/5e626289-a76c-4225-ba44-c788ded4b9dd)
 
 
