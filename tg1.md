@@ -59,11 +59,16 @@ TG3) DIAGRAMA DE CLASSES:
 https://drive.google.com/file/d/1Fr2ZOZGDo1cAbBs2moEJ72Ahau0drxc7/view?usp=sharing
 
 ![diagrama drawio](https://github.com/mariaclararamos/biblioteca/assets/162518972/dc7f9358-1642-4a7d-9699-ab247fdbb792)
+![DiagramadeClasse](https://github.com/mariaclararamos/biblioteca/assets/162518972/41dcb151-00ac-4544-81bc-ff8f5a1c7720)
+
 
 TG4) DIAGRAMA DE SEQUENCIA:
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/d4e1049d-d83c-4a88-9e27-26f565b9b76a)
 
 TG5 - Diagrama de Sequência Detalhado (Projeto) - CADASTRO.
-![Captura de tela_20-5-2024_102839_](https://github.com/mariaclararamos/biblioteca/assets/162518972/5e626289-a76c-4225-ba44-c788ded4b9dd)
+![Diagrama de Sequencia(projeto)](https://github.com/mariaclararamos/biblioteca/assets/162518972/324b5fe7-c6da-4ba5-b23d-815d11631c9d)
+
+TG6) - DIAGRAMA DE PROJETO:
+![DiagramaProjeto - TG6](https://github.com/mariaclararamos/biblioteca/assets/162518972/3d488893-11da-4253-9763-f7d428440dc7)
 
 
