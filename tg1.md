@@ -69,6 +69,6 @@ TG5 - Diagrama de Sequência Detalhado (Projeto) - CADASTRO.
 ![Diagrama de Sequencia(projeto)](https://github.com/mariaclararamos/biblioteca/assets/162518972/324b5fe7-c6da-4ba5-b23d-815d11631c9d)
 
 TG6) - DIAGRAMA DE PROJETO:
-![DiagramaProjeto - TG6](https://github.com/mariaclararamos/biblioteca/assets/162518972/3d488893-11da-4253-9763-f7d428440dc7)
 
+![Captura de tela_21-5-2024_84042_](https://github.com/mariaclararamos/biblioteca/assets/162518972/2c0dd1fe-922f-4890-b37c-fd16a8d6eae4)
 
