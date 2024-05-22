@@ -65,7 +65,7 @@ https://drive.google.com/file/d/1Fr2ZOZGDo1cAbBs2moEJ72Ahau0drxc7/view?usp=shari
 TG4) DIAGRAMA DE SEQUENCIA:
 ![image](https://github.com/mariaclararamos/biblioteca/assets/162518972/d4e1049d-d83c-4a88-9e27-26f565b9b76a)
 
-TG5 - Diagrama de Sequência Detalhado (Projeto) - EMPRESTIMO.
+TG5 - Diagrama de Sequência Detalhado (Projeto) - EMPRESTIMO. (usuario = bibliotecario)
 ![Captura de tela_22-5-2024_93018_](https://github.com/mariaclararamos/biblioteca/assets/162518972/1a58beee-8cfa-4460-b35c-b240b9fca115)
 
 
